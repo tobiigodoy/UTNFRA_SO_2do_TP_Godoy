@@ -167,3 +167,34 @@ cd UTNFRA_SO_2do_TP_Godoy
 cp -r ~/UTN-FRA_SO_Examenes/202406 .
 cp -r ~/RTA_Examen_$(date +%Y%m%d) .
 history -a
+cp ~/.bash_history .
+ls -la
+git add .
+git commit -m "Entrega 2do TP - Godoy"
+git config --global user.email "tobiasgodoyy7@gmail.com"
+git config --global user.name "Tobias Godoy"
+git add .
+git commit -m "Entrega 2do TP - Godoy"
+git log -1
+git push origin main
+git push origin main
+git push origin main
+nano ~/RTA_Examen_$(date +%Y%m%d)/Punto_E.sh
+cd ~/UTNFRA_SO_2do_TP_Godoy
+cp ~/RTA_Examen_$(date +%Y%m%d)/Punto_E.sh RTA_Examen_$(date +%Y%m%d)/
+git add .
+git commit -m "Agrego Punto_E.sh"
+git push origin main
+sudo adduser godoy
+sudo usermod -aG sudo godoy
+su - godoy
+history -a
+grep -i "adduser\|usermod" ~/.bash_history
+cd ~/UTNFRA_SO_2do_TP_Godoy
+cp ~/.bash_history .
+git add .
+git commit -m "Actualizo historial con creacion de usuario personal"
+git push origin main
+cat ~/.bash_history_clean > ~/.bash_history
+grep -n "github_pat_" ~/.bash_history
+rm ~/.bash_history_clean
