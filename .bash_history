@@ -198,3 +198,10 @@ git push origin main
 cat ~/.bash_history_clean > ~/.bash_history
 grep -n "github_pat_" ~/.bash_history
 rm ~/.bash_history_clean
+cp ~/.bash_history .
+git add .bash_history
+git commit --amend -m "Actualizo historial con creacion de usuario personal"
+git push origin main
+grep -n "adduser\|usermod" ~/.bash_history
+cp -r ~/UTN-FRA_SO_Examenes/202406/. ./202406/
+cp -r ~/RTA_Examen_$(date +%Y%m%d)/. ./RTA_Examen_$(date +%Y%m%d)/
